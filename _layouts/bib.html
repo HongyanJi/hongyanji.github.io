@@ -165,6 +165,11 @@
             <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0">PDF</a>
             {%- endif %}
           {%- endif %}
+          {%- assign share = site.data.sharelinks[entry.key] %}
+          {%- assign build_date = site.time | date: '%Y-%m-%d' %}
+          {%- if share and build_date < share.expires %}
+            <a href="{{ share.url }}" class="btn btn-sm z-depth-0" title="Free access to the published version until {{ share.expires | date: '%B %-d, %Y' }}">Free access</a>
+          {%- endif %}
           {%- if entry.supp %}
             {% if entry.supp contains '://' -%}
             <a href="{{ entry.supp }}" class="btn btn-sm z-depth-0">Award certificate</a>

@@ -1,0 +1,6 @@
+# Elsevier Share Links: free access to the published version of an article.
+# Keyed by BibTeX key. The "Free access" button is shown only if the site is
+# built before the `expires` date (Elsevier: "before February 19, 2027").
+ji2026rulingsets:
+  url: "https://authors.elsevier.com/a/1oM%7E4_6wzEf0mQ"
+  expires: "2027-02-19"
